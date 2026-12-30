@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/itsnewtjam/launchpad/compare/v1.0.0...v1.0.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* add site router ([#4](https://github.com/itsnewtjam/launchpad/issues/4)) ([33768fe](https://github.com/itsnewtjam/launchpad/commit/33768feb2f3fdd342c90d3afd975f6331f3b02d1))
+
 ## [1.0.0](https://github.com/itsnewtjam/launchpad/compare/v1.0.0...v1.0.0) (2026-10-06)
 
 
